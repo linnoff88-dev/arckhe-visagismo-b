@@ -7,7 +7,7 @@ Use uma VPS Linux com Docker Engine e plugin Compose v2. Dimensionamento inicial
 Aponte o DNS do domínio para o IP da VPS. Libere 80/TCP e 443/TCP (443/UDP opcional). O Caddy emite e renova HTTPS automaticamente. Se a VPS já usa Nginx/Traefik/Caddy nessas portas, integre ao proxy existente; nêo pare outros serviços para liberar portas.
 
 ```bash
-git clone https://github.com/linnoff88-dev/visagismo-b.git
+git clone https://github.com/linnoff88-dev/arckhe-visagismo-b.git
 cd visagismo-b
 cp .env.example .env
 chmod 600 .env

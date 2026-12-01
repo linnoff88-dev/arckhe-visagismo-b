@@ -1,1 +1,29 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 {% extends 'base.html' %}{% block content %}<div class="narrow"><span class="eyebrow">Nova consulta</span><h1>Primeiro, vamos ouvir.</h1><p class="lead">{{'Conte suas preferências para o profissional.' if public_token else 'Preencha junto com o cliente.'}} As preferências orientam a conversa; a foto complementa.</p><form action="{{submit_url or '/novo'}}" method="post" enctype="multipart/form-data" class="panel stack" data-submit><input type="hidden" name="csrf_token" value="{{public_token or user.csrf}}"><div><label for="client">Nome do cliente</label><input id="client" name="client" required minlength="2" maxlength="100" autocomplete="name"></div><div><label for="preference">Como você quer usar o cabelo?</label><textarea id="preference" name="preference" required maxlength="1000" placeholder="O que gosta, o que deseja mudar e o que prefere evitar."></textarea></div><div><label for="maintenance">Rotina de finalizaçêo</label><select id="maintenance" name="maintenance"><option value="low">Quero praticidade, com pouco produto</option><option value="medium">Posso dedicar alguns minutos à finalizaçêo</option></select></div><div><label for="beard">Preferência de barba</label><select id="beard" name="beard"><option value="yes">Manter e orientar o desenho da barba</option><option value="no">Prefiro sem barba</option></select></div><div><label for="photo">Foto frontal do rosto</label><p class="small" id="photo-help">Cabeça reta, câmera na altura dos olhos, rosto inteiro e apenas uma pessoa. Evite filtros e óculos. JPEG, PNG, WEBP ou HEIC, até 12 MB.</p><input id="photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp,image/heic,.heic" required aria-describedby="photo-help"><img class="photo hidden" id="preview" alt="Prévia da foto selecionada"></div>{% if image_enabled %}<label class="check"><input name="simulation" type="checkbox" value="yes">Solicitar simulaçêo por IA. O cliente autoriza o envio da foto ao provedor configurado para esta finalidade. A imagem será uma referência aproximada, sujeita a revisêo.</label>{% else %}<p class="notice">Esta instalaçêo entrega recomendações sem simulaçêo visual. O administrador pode habilitar um provedor de imagem.</p>{% endif %}<label class="check"><input name="consent" type="checkbox" value="yes" required>{{'Confirmo que tenho 18 anos ou mais, autorizo esta análise e fui informado sobre o tratamento e a exclusêo das fotos.' if public_token else 'Confirmo que o cliente tem 18 anos ou mais, autorizou esta análise e foi informado sobre o tratamento e a exclusêo das fotos.'}}</label><a href="/privacidade" target="_blank" rel="noopener">Consultar política de dados</a><button type="submit">Preparar recomendaçêo</button><p class="small">O relatório será liberado depois da revisêo do barbeiro.</p></form></div>{% endblock %}

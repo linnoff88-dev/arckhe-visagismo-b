@@ -4,7 +4,7 @@
 
 Consultoría de estilo para barberías, en portugués, con análisis facial real, revisión profesional e implementación en **VPS**.
 
-**[Guía pública](https://linnoff88-dev.github.io/arckhe-/guia/es/)** · [Instalación en la VPS](VPS.md) · [Plan original](PLANO.md)
+**[Guía pública](https://linnoff88-dev.github.io/arckhe-visagismo-b/guia/es/)** · [Instalación en la VPS](VPS.md) · [Plan original](PLANO.md)
 
 ## Qué está implementado
 
@@ -30,7 +30,7 @@ La suscripción automática B2B y la agenda con recordatorios no forman parte de
 El destino es una VPS Linux con Docker Compose, dominio y puertos 80/443 disponibles. Se recomienda comenzar con 2 vCPUs, 4 GB RAM y 20 GB de disco, y validar la carga real. No se necesita GPU cuando la simulación usa fal.ai; sin proveedor, la consulta funciona sin imagen generada.
 
 ```bash
-git clone https://github.com/linnoff88-dev/visagismo-b.git
+git clone https://github.com/linnoff88-dev/arckhe-visagismo-b.git
 cd visagismo-b
 cp .env.example .env
 # Edite DOMAIN e PUBLIC_URL; configure las integraciones opcionales.

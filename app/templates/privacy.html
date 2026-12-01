@@ -1,1 +1,29 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 {% extends 'base.html' %}{% block content %}<article class="narrow"><span class="eyebrow">Dados e privacidade</span><h1>Suas fotos têm uma finalidade.</h1><p>Esta instalaçêo usa nome, preferências e foto frontal para apoiar uma consulta de estilo conduzida pela barbearia. O sistema estima proporções, nêo reconhece sua identidade e nêo faz diagnóstico de saúde.</p><h2>Quem acessa</h2><p>Os profissionais com acesso à sua barbearia e o administrador responsável pela instalaçêo. Ao solicitar simulaçêo, a foto também é processada pelo serviço de imagem configurado. A barbearia deve informar qual provedor está ativo e suas condições antes do envio.</p><h2>Tempo de armazenamento</h2><p>Fotos: até {{photo_hours}} horas. Relatórios e histórico: até {{report_days}} dias. A rotina automática verifica a retençêo a cada minuto enquanto o worker está ativo. Backups seguem a política operacional da barbearia.</p><h2>Compartilhamento e exclusêo</h2><p>O profissional pode emitir um link de relatório sem fotos, válido por 7 dias, e revogá-lo. Solicite acesso ou exclusêo dos dados à barbearia que realizou seu atendimento.</p><h2>Antes do atendimento</h2><p>O responsável pela instalaçêo deve informar sua identidade, contato, finalidade e fundamento do tratamento, provedores e política de backups. Este texto operacional precisa ser complementado com essas informações antes do uso comercial.</p><p>Este fluxo é destinado a adultos. A simulaçêo por IA é opcional e nêo garante o resultado do corte.</p></article>{% endblock %}
