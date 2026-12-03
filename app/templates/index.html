@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App\Templates — Visagismo B · v1.1.0 — ARCKHÉ AI</title>
+<link rel="icon" href="../capa/favicon.ico">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Sora, 'Segoe UI', system-ui, sans-serif; background: #0a0a14; color: #e8e6e0; min-height: 100vh; padding: 2.5rem 1.5rem; }
+  h1 { font-size: 1.6rem; margin-bottom: 1.2rem; background: linear-gradient(135deg, #6C67BD, #697B93); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  .lista { max-width: 760px; }
+  .lista a { display: block; padding: 0.7rem 1rem; margin: 0.4rem 0; background: #141422; border-radius: 8px; color: #e8e6e0; text-decoration: none; }
+  .lista a:hover { background: #6C67BD; }
+  .voltar { color: #697B93; font-size: 0.9rem; text-decoration: none; }
+  .rodape { text-align: center; padding: 2rem 0; color: #6b6880; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+  <a class="voltar" href="../">← voltar</a>
+  <h1>App\Templates — Visagismo B · v1.1.0</h1>
+  <div class="lista">
+    <a href="base.html">{% block title %}Visagismo B{% endblock %}</a>
+    <a href="checkout.html">Cobrança criada.</a>
+    <a href="customer.html">Olá, {{row.client}}.</a>
+    <a href="customer_checkout.html">Pagamento seguro.</a>
+    <a href="dashboard.html">Atendimentos</a>
+    <a href="detail.html">{{row.client}}</a>
+    <a href="error.html">Vamos ajustar isso.</a>
+    <a href="index.html">App\Templates — Visagismo B · v1.1.0 — ARCKHÉ AI</a>
+    <a href="landing.html">Um bom corte começa com uma boa conversa.</a>
+    <a href="login.html">Vamos cuidar do próximo estilo.</a>
+    <a href="new.html">Primeiro, vamos ouvir.</a>
+    <a href="payment_return.html">Obrigado. Vamos conferir o pagamento.</a>
+    <a href="privacy.html">Suas fotos têm uma finalidade.</a>
+    <a href="settings.html">A sua barbearia.</a>
+    <a href="share.html">Relatório pronto para compartilhar.</a>
+    <a href="storefront.html">Vamos encontrar o seu próximo estilo.</a>
+  </div>
+  <div class="rodape">ARCKHÉ AI · arckhe-visagismo-b</div>
+</body>
+</html>
