@@ -1,5 +1,5 @@
 <!doctype html><html lang="pt-BR"><head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{% block title %}Visagismo B{% endblock %}</title><link rel="stylesheet" href="/static/app.css"><script src="/static/app.js" defer></script><style>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{% block title %}Visagismo B{% endblock %}</title><link rel="stylesheet" href="/"><script src="/" defer></script><style>
 /* === ARCKHÉ Responsive === */
 @media (max-width: 768px) {
     body { font-size: 15px; }
@@ -27,4 +27,4 @@
 }
 /* Viewport meta (se não existir) */
 </style>
-</head><body><nav><div class="wrap"><a class="brand" href="{{ '/painel' if user else '/' }}">{{ brand.name if brand else 'Visagismo B' }}</a><div class="navlinks">{% if user %}<a href="/painel">Atendimentos</a><a href="/configuracoes">Barbearia</a><form class="inline" action="/sair" method="post"><input type="hidden" name="csrf_token" value="{{user.csrf}}"><button>Sair</button></form>{% else %}<a href="/entrar">Acesso profissional</a>{% endif %}</div></div></nav><main><div class="wrap">{% block content %}{% endblock %}</div></main><footer><div class="wrap">Visagismo B · v{{version}} · O profissional orienta. A tecnologia apoia. <a href="/privacidade">Privacidade</a></div></footer></body></html>
+</head><body><nav><div class="wrap"><a class="brand" href="{{ '/' if user else '/' }}">{{ brand.name if brand else 'Visagismo B' }}</a><div class="navlinks">{% if user %}<a href="/">Atendimentos</a><a href="/">Barbearia</a><form class="inline" action="/sair" method="post"><input type="hidden" name="csrf_token" value="{{user.csrf}}"><button>Sair</button></form>{% else %}<a href="/">Acesso profissional</a>{% endif %}</div></div></nav><main><div class="wrap">{% block content %}{% endblock %}</div></main><footer><div class="wrap">Visagismo B · v{{version}} · O profissional orienta. A tecnologia apoia. <a href="/">Privacidade</a></div></footer></body></html>
