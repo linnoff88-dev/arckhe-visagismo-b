@@ -1,4 +1,4 @@
-[![arckhe-visagismo-b — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-visagismo-b/)
+[![arckhe-visagismo-b — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-visagismo-b/guia/)
 
 # Visagismo B · v1.1.0
 
